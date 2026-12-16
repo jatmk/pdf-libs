@@ -1,0 +1,61 @@
+Each file lists its source URL followed by the expected GitHub Pages URL after upload. Save using the filename shown above each pair.
+
+fflate.min.js  32665 bytes
+https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.js
+https://jatmk.github.io/pdf-libs/libs/scanner/fflate.min.js
+
+pdf-lib.min.js  525099 bytes
+https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js
+https://jatmk.github.io/pdf-libs/libs/scanner/pdf-lib.min.js
+
+pdf.min.mjs  352645 bytes
+https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs
+https://jatmk.github.io/pdf-libs/libs/scanner/pdf.min.mjs
+
+pdf.worker.min.mjs  1375838 bytes
+https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs
+https://jatmk.github.io/pdf-libs/libs/scanner/pdf.worker.min.mjs
+
+peerjs.min.js  86948 bytes
+https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js
+https://jatmk.github.io/pdf-libs/libs/scanner/peerjs.min.js
+
+qrcode.min.js  19927 bytes
+https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js
+https://jatmk.github.io/pdf-libs/libs/scanner/qrcode.min.js
+
+opencv.js  10378215 bytes
+https://cdn.jsdelivr.net/npm/@techstark/opencv-js@4.10.0-release.1/dist/opencv.js
+https://jatmk.github.io/pdf-libs/libs/scanner/opencv.js
+
+tesseract.min.js  62961 bytes
+https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js
+https://jatmk.github.io/pdf-libs/libs/scanner/tesseract.min.js
+
+worker.min.js  111162 bytes
+https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/worker.min.js
+https://jatmk.github.io/pdf-libs/libs/scanner/worker.min.js
+
+tesseract-core-lstm.wasm.js  3954181 bytes
+https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0/tesseract-core-lstm.wasm.js
+https://jatmk.github.io/pdf-libs/libs/scanner/tesseract-core-lstm.wasm.js
+
+tesseract-core-simd-lstm.wasm.js  3954569 bytes
+https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0/tesseract-core-simd-lstm.wasm.js
+https://jatmk.github.io/pdf-libs/libs/scanner/tesseract-core-simd-lstm.wasm.js
+
+tesseract-core-simd.wasm.js  4751193 bytes
+https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0/tesseract-core-simd.wasm.js
+https://jatmk.github.io/pdf-libs/libs/scanner/tesseract-core-simd.wasm.js
+
+tesseract-core.wasm.js  4750805 bytes
+https://cdn.jsdelivr.net/npm/tesseract.js-core@6.0.0/tesseract-core.wasm.js
+https://jatmk.github.io/pdf-libs/libs/scanner/tesseract-core.wasm.js
+
+eng.traineddata.gz  2952873 bytes
+https://cdn.jsdelivr.net/npm/@tesseract.js-data/eng@1.0.0/4.0.0_best_int/eng.traineddata.gz
+https://jatmk.github.io/pdf-libs/libs/scanner/eng.traineddata.gz
+
+hin.traineddata.gz  1389692 bytes
+https://cdn.jsdelivr.net/npm/@tesseract.js-data/hin@1.0.0/4.0.0_best_int/hin.traineddata.gz
+https://jatmk.github.io/pdf-libs/libs/scanner/hin.traineddata.gz
