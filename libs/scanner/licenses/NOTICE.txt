@@ -1,0 +1,5 @@
+Keep these notices with the scanner dependencies.
+OpenCV.js is supplied via @techstark/opencv-js. OpenCV 4.10.0 is distributed under Apache-2.0. https://github.com/opencv/opencv
+Tesseract English and Hindi language data are packaged by @tesseract.js-data (Balearica and contributors, MIT package metadata) using 4.0.0_best_int. Tesseract language data project https://github.com/tesseract-ocr/tessdata_fast (Apache-2.0).
+QRCode.js includes QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase, MIT. See the qrcodejs license for the MIT terms.
+Files are copied from versioned npm package distributions. fflate's umd/index.js is named fflate.min.js here.
